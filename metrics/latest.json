@@ -1,34 +1,34 @@
 {
   "$schema": "https://raw.githubusercontent.com/hidane-dev/benchmark-results/main/metrics/schema.json",
   "schema_version": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:52:28Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:20:27Z",
   "github": {
     "hidane-dev/hidane": {
       "stars": {
         "value": 5,
         "source": "https://api.github.com/repos/hidane-dev/hidane",
-        "fetched_at": "2026-12-31T14:52:28Z"
+        "fetched_at": "2027-01-01T15:20:27Z"
       },
       "forks": {
         "value": 0,
         "source": "https://api.github.com/repos/hidane-dev/hidane",
-        "fetched_at": "2026-12-31T14:52:28Z"
+        "fetched_at": "2027-01-01T15:20:27Z"
       },
       "watchers": {
         "value": 0,
         "source": "https://api.github.com/repos/hidane-dev/hidane",
-        "fetched_at": "2026-12-31T14:52:28Z"
+        "fetched_at": "2027-01-01T15:20:27Z"
       },
       "release_downloads": {
         "value": {
-          "archive_downloads": 12011,
+          "archive_downloads": 12131,
           "releases": [
             {
               "tag": "v0.7.1",
               "published_at": "2026-12-28T08:23:57Z",
               "prerelease": false,
-              "archive_downloads": 55,
+              "archive_downloads": 82,
               "assets": [
                 {
                   "name": "hidane-0.7.1-aarch64-apple-darwin.cdx.json",
@@ -68,7 +68,7 @@
                 },
                 {
                   "name": "hidane-0.7.1-x86_64-unknown-linux-musl.tar.gz",
-                  "downloads": 33
+                  "downloads": 60
                 },
                 {
                   "name": "hidane-0.7.1.intoto.jsonl",
@@ -76,7 +76,7 @@
                 },
                 {
                   "name": "sha256sums.txt",
-                  "downloads": 34
+                  "downloads": 61
                 }
               ]
             },
@@ -84,7 +84,7 @@
               "tag": "v0.7.0",
               "published_at": "2026-11-10T10:43:42Z",
               "prerelease": false,
-              "archive_downloads": 6450,
+              "archive_downloads": 6543,
               "assets": [
                 {
                   "name": "hidane-0.7.0-aarch64-apple-darwin.cdx.json",
@@ -124,7 +124,7 @@
                 },
                 {
                   "name": "hidane-0.7.0-x86_64-unknown-linux-musl.tar.gz",
-                  "downloads": 6298
+                  "downloads": 6391
                 },
                 {
                   "name": "hidane-0.7.0.intoto.jsonl",
@@ -563,7 +563,7 @@
           ]
         },
         "source": "https://api.github.com/repos/hidane-dev/hidane/releases?per_page=100",
-        "fetched_at": "2026-12-31T14:52:29Z"
+        "fetched_at": "2027-01-01T15:20:27Z"
       },
       "dependents": {
         "value": null,
@@ -576,17 +576,17 @@
       "stars": {
         "value": 0,
         "source": "https://api.github.com/repos/hidane-dev/setup-hidane",
-        "fetched_at": "2026-12-31T14:52:30Z"
+        "fetched_at": "2027-01-01T15:20:28Z"
       },
       "forks": {
         "value": 0,
         "source": "https://api.github.com/repos/hidane-dev/setup-hidane",
-        "fetched_at": "2026-12-31T14:52:30Z"
+        "fetched_at": "2027-01-01T15:20:28Z"
       },
       "watchers": {
         "value": 0,
         "source": "https://api.github.com/repos/hidane-dev/setup-hidane",
-        "fetched_at": "2026-12-31T14:52:30Z"
+        "fetched_at": "2027-01-01T15:20:28Z"
       },
       "workflow_usage": {
         "value": null,
@@ -601,248 +601,248 @@
       "downloads_total": {
         "value": 182,
         "source": "https://crates.io/api/v1/crates/hidane",
-        "fetched_at": "2026-12-31T14:52:31Z"
+        "fetched_at": "2027-01-01T15:20:29Z"
       },
       "downloads_last_90_days": {
         "value": 182,
         "source": "https://crates.io/api/v1/crates/hidane",
-        "fetched_at": "2026-12-31T14:52:31Z"
+        "fetched_at": "2027-01-01T15:20:29Z"
       }
     },
     "hidane-core": {
       "downloads_total": {
         "value": 272,
         "source": "https://crates.io/api/v1/crates/hidane-core",
-        "fetched_at": "2026-12-31T14:52:31Z"
+        "fetched_at": "2027-01-01T15:20:29Z"
       },
       "downloads_last_90_days": {
         "value": 272,
         "source": "https://crates.io/api/v1/crates/hidane-core",
-        "fetched_at": "2026-12-31T14:52:31Z"
+        "fetched_at": "2027-01-01T15:20:29Z"
       }
     },
     "hidane-proto": {
       "downloads_total": {
         "value": 334,
         "source": "https://crates.io/api/v1/crates/hidane-proto",
-        "fetched_at": "2026-12-31T14:52:32Z"
+        "fetched_at": "2027-01-01T15:20:30Z"
       },
       "downloads_last_90_days": {
         "value": 334,
         "source": "https://crates.io/api/v1/crates/hidane-proto",
-        "fetched_at": "2026-12-31T14:52:32Z"
+        "fetched_at": "2027-01-01T15:20:30Z"
       }
     },
     "hidane-rules": {
       "downloads_total": {
         "value": 223,
         "source": "https://crates.io/api/v1/crates/hidane-rules",
-        "fetched_at": "2026-12-31T14:52:33Z"
+        "fetched_at": "2027-01-01T15:20:31Z"
       },
       "downloads_last_90_days": {
         "value": 223,
         "source": "https://crates.io/api/v1/crates/hidane-rules",
-        "fetched_at": "2026-12-31T14:52:33Z"
+        "fetched_at": "2027-01-01T15:20:31Z"
       }
     }
   },
   "npm": {
     "hidane": {
       "downloads_last_day": {
-        "value": 1244,
+        "value": 1029,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/hidane",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:32Z"
       },
       "downloads_last_7_days": {
-        "value": 10728,
+        "value": 7863,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/hidane",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:32Z"
       },
       "downloads_last_30_days": {
-        "value": 36925,
+        "value": 37171,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/hidane",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:32Z"
       }
     },
     "@hidane-dev/darwin-arm64": {
       "downloads_last_day": {
-        "value": 6,
+        "value": 3,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-arm64",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:33Z"
       },
       "downloads_last_7_days": {
-        "value": 87,
+        "value": 57,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-arm64",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:33Z"
       },
       "downloads_last_30_days": {
-        "value": 357,
+        "value": 359,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-arm64",
-        "fetched_at": "2026-12-31T14:52:34Z"
+        "fetched_at": "2027-01-01T15:20:33Z"
       }
     },
     "@hidane-dev/darwin-x64": {
       "downloads_last_day": {
-        "value": 3,
+        "value": 0,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-x64",
-        "fetched_at": "2026-12-31T14:52:35Z"
+        "fetched_at": "2027-01-01T15:20:34Z"
       },
       "downloads_last_7_days": {
-        "value": 63,
+        "value": 55,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-x64",
-        "fetched_at": "2026-12-31T14:52:35Z"
+        "fetched_at": "2027-01-01T15:20:34Z"
       },
       "downloads_last_30_days": {
         "value": 326,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/darwin-x64",
-        "fetched_at": "2026-12-31T14:52:35Z"
+        "fetched_at": "2027-01-01T15:20:34Z"
       }
     },
     "@hidane-dev/linux-arm64": {
       "downloads_last_day": {
-        "value": 11,
+        "value": 6,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-arm64",
-        "fetched_at": "2026-12-31T14:52:36Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       },
       "downloads_last_7_days": {
-        "value": 92,
+        "value": 90,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-arm64",
-        "fetched_at": "2026-12-31T14:52:36Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       },
       "downloads_last_30_days": {
-        "value": 622,
+        "value": 624,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-arm64",
-        "fetched_at": "2026-12-31T14:52:36Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       }
     },
     "@hidane-dev/linux-x64": {
       "downloads_last_day": {
-        "value": 1197,
+        "value": 979,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-x64",
-        "fetched_at": "2026-12-31T14:52:37Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       },
       "downloads_last_7_days": {
-        "value": 10379,
+        "value": 7507,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-x64",
-        "fetched_at": "2026-12-31T14:52:37Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       },
       "downloads_last_30_days": {
-        "value": 35870,
+        "value": 36094,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/linux-x64",
-        "fetched_at": "2026-12-31T14:52:37Z"
+        "fetched_at": "2027-01-01T15:20:35Z"
       }
     },
     "@hidane-dev/win32-x64": {
       "downloads_last_day": {
-        "value": 2,
+        "value": 3,
         "period": {
-          "start": "2026-12-30",
-          "end": "2026-12-30"
+          "start": "2026-12-31",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/win32-x64",
-        "fetched_at": "2026-12-31T14:52:38Z"
+        "fetched_at": "2027-01-01T15:20:36Z"
       },
       "downloads_last_7_days": {
-        "value": 74,
+        "value": 69,
         "period": {
-          "start": "2026-12-24",
-          "end": "2026-12-30"
+          "start": "2026-12-25",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/win32-x64",
-        "fetched_at": "2026-12-31T14:52:38Z"
+        "fetched_at": "2027-01-01T15:20:36Z"
       },
       "downloads_last_30_days": {
-        "value": 345,
+        "value": 343,
         "period": {
-          "start": "2026-12-01",
-          "end": "2026-12-30"
+          "start": "2026-12-02",
+          "end": "2026-12-31"
         },
         "source": "https://api.npmjs.org/downloads/range/last-month/@hidane-dev/win32-x64",
-        "fetched_at": "2026-12-31T14:52:38Z"
+        "fetched_at": "2027-01-01T15:20:36Z"
       }
     }
   },
   "pub_dev": {
     "hidane": {
       "downloads_last_30_days": {
-        "value": 335,
+        "value": 340,
         "source": "https://pub.dev/api/packages/hidane/score",
-        "fetched_at": "2026-12-31T14:52:39Z"
+        "fetched_at": "2027-01-01T15:20:37Z"
       },
       "likes": {
         "value": 1,
         "source": "https://pub.dev/api/packages/hidane/score",
-        "fetched_at": "2026-12-31T14:52:39Z"
+        "fetched_at": "2027-01-01T15:20:37Z"
       },
       "pub_points": {
         "value": 160,
         "source": "https://pub.dev/api/packages/hidane/score",
-        "fetched_at": "2026-12-31T14:52:39Z"
+        "fetched_at": "2027-01-01T15:20:37Z"
       },
       "pub_points_max": {
         "value": 160,
         "source": "https://pub.dev/api/packages/hidane/score",
-        "fetched_at": "2026-12-31T14:52:39Z"
+        "fetched_at": "2027-01-01T15:20:37Z"
       }
     }
   },

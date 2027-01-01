@@ -1054,6 +1054,19 @@
       "official": "1.22.0"
     },
     {
+      "path": "results/nightly/2027/01/2027-01-01-nightly.json",
+      "kind": "nightly",
+      "timestamp": "2027-01-01T23:31:05Z",
+      "benchmark_version": "1",
+      "environment_revision": 1,
+      "machine": "aws-c7i-xlarge-01",
+      "stable": true,
+      "hidane": "0.7.1",
+      "hidane_commit": "0454e5a10180fd4df47bf3146feb81855ecd55b0",
+      "engine_commit": "0454e5a10180fd4df47bf3146feb81855ecd55b0",
+      "official": "1.22.0"
+    },
+    {
       "path": "results/release/2026/10/2026-10-13-release-123304.json",
       "kind": "release",
       "timestamp": "2026-10-13T12:33:04Z",
